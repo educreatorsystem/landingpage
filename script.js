@@ -93,6 +93,13 @@ const products = [
     image: "assets/products/takwim-2027.png",
     url: "https://educreatorsystem.github.io/sistemtakwimsksungaitiram2026/",
   },
+  {
+    id: "carian-slip-murid",
+    name: "SISTEM CARIAN SLIP MURID",
+    price: 40,
+    image: "assets/products/carian-slip-murid.png",
+    url: "https://educreatorsystem.github.io/cariansliplandingpage/",
+  },
 ];
 
 const state = {
