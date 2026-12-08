@@ -764,6 +764,7 @@ body {
 .product-card:nth-child(12) { --card-accent: #7867bd; background: #eeeafb; }
 .product-card:nth-child(13) { --card-accent: #3f9382; background: #e4f5f1; }
 .product-card:nth-child(14) { --card-accent: #77479e; background: #f5eafa; }
+.product-card:nth-child(15) { --card-accent: #287852; background: #e7f6dd; }
 
 .product-card h3 {
   color: #405169;
@@ -855,6 +856,7 @@ input[type="checkbox"] {
 .choice-item:nth-child(12) { --choice-accent: #7867bd; background: #eeeafb; }
 .choice-item:nth-child(13) { --choice-accent: #3f9382; background: #e4f5f1; }
 .choice-item:nth-child(14) { --choice-accent: #77479e; background: #f5eafa; }
+.choice-item:nth-child(15) { --choice-accent: #287852; background: #e7f6dd; }
 
 .choice-item input[type="checkbox"] {
   accent-color: var(--choice-accent);

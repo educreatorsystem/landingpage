@@ -100,6 +100,13 @@ const products = [
     image: "assets/products/carian-slip-murid.png",
     url: "https://educreatorsystem.github.io/cariansliplandingpage/",
   },
+  {
+    id: "daftar-unit-koko",
+    name: "Daftar Unit Koko (Mengikut Kuota)",
+    price: 40,
+    image: "assets/products/daftar-unit-koko.png",
+    url: "https://sites.google.com/moe-dl.edu.my/landingpagekoko/daftarkoko",
+  },
 ];
 
 const state = {
