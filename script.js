@@ -101,11 +101,18 @@ const products = [
     url: "https://educreatorsystem.github.io/cariansliplandingpage/",
   },
   {
-    id: "daftar-unit-koko",
-    name: "Daftar Unit Koko (Mengikut Kuota)",
-    price: 40,
-    image: "assets/products/daftar-unit-koko.png",
-    url: "https://sites.google.com/moe-dl.edu.my/landingpagekoko/daftarkoko",
+    id: "dashboard-koko-sekolah",
+    name: "DASHBOARD KOKO SEKOLAH (4 SISTEM PENGURUSAN KOKO)",
+    price: 100,
+    image: "assets/products/carian-unit-kokurikulum.png",
+    url: "https://sites.google.com/moe-dl.edu.my/sdayakokoworkshop/kokosdaya",
+  },
+  {
+    id: "rakaman-kelas-dashboard-koko",
+    name: "RAKAMAN KELAS 3 HARI MEMBINA DASHBOARD KOKO + PROMPT SISTEM KOKO",
+    price: 35,
+    image: "assets/products/gemini-ebook-prompt.png",
+    url: "",
   },
 ];
 
