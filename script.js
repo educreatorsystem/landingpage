@@ -24,18 +24,11 @@ const products = [
     url: "https://sites.google.com/moe-dl.edu.my/pbd-sk-contoh/analisispbdcontoh",
   },
   {
-    id: "perekodan-pbd",
-    name: "Template Perekodan PBD",
-    price: 30,
-    image: "assets/products/perekodan-pbd.png",
-    url: "https://heryanimukhair95-bit.github.io/PEREKODAN-PBD-CONTOH/",
-  },
-  {
-    id: "rekod-penghantaran-tugasan",
-    name: "Template rekod penghantaran tugasan dan buku kerja",
-    price: 30,
+    id: "rekod-perkembangan-murid",
+    name: "REKOD PERKEMBANGAN MURID (PEREKODAN + SEMAK TUGASAN + HANTAR PROJEK)",
+    price: 50,
     image: "assets/products/rekod-tugasan-buku-kerja.png",
-    url: "https://heryanimukhair95-bit.github.io/SEMAKAN-BUKU-KERJA-DAN-TUGASAN/",
+    url: "",
   },
   {
     id: "carian-id-delima",
