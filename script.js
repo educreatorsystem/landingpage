@@ -3,6 +3,23 @@ const APP_SCRIPT_URL =
 
 const products = [
   {
+    id: "rekod-perkembangan-murid",
+    name: "REKOD PERKEMBANGAN MURID (PEREKODAN + SEMAK TUGASAN + HANTAR PROJEK)",
+    price: 50,
+    image: "assets/products/rekod-tugasan-buku-kerja.png",
+    url: "https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbyVJuZqhE9V_kNapO3CyQO2woAl4xvTVHRvTcnCiiZGnbom7_Zv-ts9sJ8tVqkvcTXN/exec",
+    isNew: true,
+    demoPassword: "yani1234",
+  },
+  {
+    id: "dashboard-koko-sekolah",
+    name: "DASHBOARD KOKO SEKOLAH (4 SISTEM PENGURUSAN KOKO)",
+    price: 100,
+    image: "assets/products/dashboard-koko-sekolah.png",
+    url: "https://sites.google.com/moe-dl.edu.my/sdayakokoworkshop/kokosdaya",
+    isNew: true,
+  },
+  {
     id: "analisis-markah-sk",
     name: "Template Sistem Analisis Markah (SK)",
     price: 40,
@@ -22,13 +39,6 @@ const products = [
     price: 40,
     image: "assets/products/analisis-pbd-sekolah.png",
     url: "https://sites.google.com/moe-dl.edu.my/pbd-sk-contoh/analisispbdcontoh",
-  },
-  {
-    id: "rekod-perkembangan-murid",
-    name: "REKOD PERKEMBANGAN MURID (PEREKODAN + SEMAK TUGASAN + HANTAR PROJEK)",
-    price: 50,
-    image: "assets/products/rekod-tugasan-buku-kerja.png",
-    url: "",
   },
   {
     id: "carian-id-delima",
@@ -92,13 +102,6 @@ const products = [
     price: 40,
     image: "assets/products/carian-slip-murid.png",
     url: "https://educreatorsystem.github.io/cariansliplandingpage/",
-  },
-  {
-    id: "dashboard-koko-sekolah",
-    name: "DASHBOARD KOKO SEKOLAH (4 SISTEM PENGURUSAN KOKO)",
-    price: 100,
-    image: "assets/products/dashboard-koko-sekolah.png",
-    url: "https://sites.google.com/moe-dl.edu.my/sdayakokoworkshop/kokosdaya",
   },
   {
     id: "rakaman-kelas-dashboard-koko",
@@ -165,7 +168,9 @@ function renderProducts() {
             <img src="${product.image}" alt="${product.name}" loading="lazy" />
           </div>
           <div>
+            ${product.isNew ? '<span class="product-new">Baru</span>' : ""}
             <h3>${product.name}</h3>
+            ${product.demoPassword ? `<p>Kata laluan demo: <strong>${product.demoPassword}</strong></p>` : ""}
             <p class="price${Number.isFinite(product.price) ? "" : " pending-price"}"><span>Harga</span>${productPrice(product)}</p>
           </div>
           ${

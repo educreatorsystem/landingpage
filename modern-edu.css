@@ -766,6 +766,17 @@ body {
 .product-card:nth-child(14) { --card-accent: #77479e; background: #f5eafa; }
 .product-card:nth-child(15) { --card-accent: #287852; background: #e7f6dd; }
 
+.product-new {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #ffdf87;
+  color: #503600;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
 .product-card h3 {
   color: #405169;
   font-size: 1.12rem;
